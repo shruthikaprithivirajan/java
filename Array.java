@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class Array {
-    public static void main(String[] args)
-   /*  {
+    public static void main(String[] args){
+    {
 
         int[] arr=new int[5];
         int[] arr1={1,2,3,4,5};
@@ -16,9 +16,9 @@ public class Array {
         }
         for(int i=0;i<arr.length;i++)
             System.out.println(arr[i]+" ");
-    } */
+    } 
    Scanner in =new Scanner(System.in);
    
         
     
-}
+
